@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "summarix"
+version = "0.1.0"
+description = "PDF Summarizer using local LLM"
+authors = [{name = "Your Name"}]
+dependencies = [
+    "streamlit",
+    "pypdf2",
+    "langchain",
+    "langchain-ollama",
+    "python-dotenv"
+]
+
+[tool.setuptools]
+packages = ["src"]

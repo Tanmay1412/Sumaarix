@@ -1,0 +1,7 @@
+streamlit
+pypdf2
+langchain
+langchain-ollama
+langchain-text-splitters
+langchain-community
+python-dotenv

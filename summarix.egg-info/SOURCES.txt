@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/streamlit_app.py
+summarix.egg-info/PKG-INFO
+summarix.egg-info/SOURCES.txt
+summarix.egg-info/dependency_links.txt
+summarix.egg-info/requires.txt
+summarix.egg-info/top_level.txt
+tests/test_chunker.py
+tests/test_pdf_parser.py
